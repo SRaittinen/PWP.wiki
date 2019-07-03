@@ -91,7 +91,8 @@ You can get a maximum of <strong>2 points in this section</strong>
 
 ---
 
-:pencil2: *Write here your description*
+:pencil2: 
+*TheRaceTime Tracker allows easy and simple race management. Clients with high credentials can create race events. Race events hold necessary information about the race and its competitors. Race times are given to the API and the API arranges them according to the given parameters. For example in the fastest time order or alphabetically. API structures the given informations to its own events. Applications can simply request different forms of information from the API and print them to the user. Also when given permission clients can also input their own data for example name or team.*
 
 ## Main concepts and relations
 ---
