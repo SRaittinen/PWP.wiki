@@ -141,8 +141,8 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 
 
-:pencil2: *Write here your text and draw the diagram*
-
+:pencil2:
+‘Master’ user creates an event for the race where data can be written by the master or the clients (when given permission, for example to register for a race). The race event holds the information about the race itself, its name, location, date, list of competitors and extra info text. Each competitor consists of name, team/club, age, gender, time and possible points. The events are either stored for a limited amount or can be archived elsewhere. Clients can also delete their own data to make the API GDPR compliant. 
 
 
 ## API uses
