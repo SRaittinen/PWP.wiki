@@ -182,7 +182,14 @@ In this section you can get a maximum of <strong>2 points</strong>
 
 
 
-:pencil2: *Write here your text*
+:pencil2:
+First client
+RaceTracker
+What we described before!
+
+Second client:
+Restaurant ranking tool:
+Client can create new objects, for example restaurants, give existing objects points and other information like opening hours or textual feedback.
 
 
 
