@@ -92,7 +92,7 @@ You can get a maximum of <strong>2 points in this section</strong>
 ---
 
 :pencil2: 
-TheRaceTime Tracker allows easy and simple race management. Clients with high credentials can create race events. Race events hold necessary information about the race and its competitors. Race times are given to the API and the API arranges them according to the given parameters. For example in the fastest time order or alphabetically. API structures the given informations to its own events. Applications can simply request different forms of information from the API and print them to the user. Also when given permission clients can also input their own data for example name or team.
+The RaceTime Tracker API is an easy and simple to use web API that manages race/competition data. The data is stored into a database which holds information of event names, competitors and their race times. Essentially the API offers an interface for managing database tables. The APIs goal is to provide a simple management tool for creating applications that for example help sports clubs manage their competition events.  The API can be used to create and app that can create race events, look up the information of certain events, their competitors and their times. The user of the API could also be a website managed by a sports club that displays their latest race results on their frontpage. 
 
 
 ## Main concepts and relations
