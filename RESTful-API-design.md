@@ -176,7 +176,7 @@ ___
 |events|X||||X|  
 |competitor|X|X||X|X|  
 |competitors|X||||X| 
-|time|X|X||X|X|  
+|time||X||X|X|  
 |times|X||||X|  
 |event times|X|||||  
 |times below|X|||||  
