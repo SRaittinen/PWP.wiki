@@ -115,10 +115,18 @@ You can get a maximum of 2.5 points after completing this section.
 
 :pencil2: *This table might serve you as a guide*
 
-|  Resource name       | Resource url | Resource description |
-|:-------------------: |:------------:|:--------------------:|
-|Resource Name 1       |              |                      |
-|Resource Name 2       |              |                      |
+|  Resource name           | Resource url | Resource description |
+|:-----------------------: |:------------:|:--------------------:|
+|event|/api/event|                      |
+|events|/api/events|                      |
+|competitor|/api/competitor|                      |
+|competitors|/api/competitors|                      |
+|time|/api/time|                      |
+|times|/api/times|                      |
+|times below|/api/times/below|                      |
+|top times|/api/times/top|                      |
+|competitor times for event|/api/time/competitor/event|                      |
+|competitor times|/api/times/competitor|                      |
 
 
 :pencil2: *Draw here your state machine diagram*
