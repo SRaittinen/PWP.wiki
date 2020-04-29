@@ -127,8 +127,8 @@ You can get a maximum of 3 points after completing this section.
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |timeId|INT||AUTO_INCREMENT|PRIMARY KEY|| 
 |time|FLOAT|NOT NULL||UNIQUE|| 
-|eventName|VARCHAR(100)|NOT NULL|||| 
-|competitorName|VARCHAR(100)|NOT NULL||||  
+|eventName|VARCHAR(100)|NOT NULL|||foreign key, references EVENTS.name| 
+|competitorName|VARCHAR(100)|NOT NULL|||foreign key, references COMPETITORS.name|  
 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
