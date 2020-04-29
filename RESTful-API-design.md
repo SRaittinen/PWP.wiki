@@ -123,6 +123,7 @@ You can get a maximum of 2.5 points after completing this section.
 |competitors|/api/competitors|                      |
 |time|/api/time|                      |
 |times|/api/times|                      |
+|event times|/api/times/event|                      |
 |times below|/api/times/below|                      |
 |top times|/api/times/top|                      |
 |competitor times for event|/api/time/competitor/event|                      |
@@ -177,6 +178,7 @@ ___
 |competitors|X||||X| 
 |time|X|X||X|X|  
 |times|X||||X|  
+|event times|X|||||  
 |times below|X|||||  
 |top times|X|||||  
 |competitor times for event|X|||||  
