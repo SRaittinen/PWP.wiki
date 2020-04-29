@@ -169,13 +169,19 @@ ___
 
 :pencil2: *This table might serve you as a guide*
 
-|         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
-|:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|Resource Name 1|||||| 
-|Resource Name 2||||||  
-|Resource Name 3||||||  
-|Resource Name 4|||||| 
-|Resource Name 5||||||  
+|                           | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
+|:------------------------: |:------:|:-----:|:-------:|:------:|:--------:|
+|event|X|X||X|X| 
+|events|X||||X|  
+|competitor|X|X||X|X|  
+|competitors|X||||X| 
+|time|X|X||X|X|  
+|times|X||||X|  
+|times below|X|||||  
+|top times|X|||||  
+|competitor times for event|X|||||  
+|competitor times|X|||||  
+
 
 ~~:pencil2: *Do not forget to include the sequence diagram*~~
 
