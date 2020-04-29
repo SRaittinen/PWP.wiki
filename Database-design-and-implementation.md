@@ -106,14 +106,30 @@ You can get a maximum of 3 points after completing this section.
 
 ---
 
-:pencil2: *The table can have the following structure*
-
+:pencil2: *The table can have the following structure*  
+**EVENTS**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+|eventId|INT||AUTO_INCREMENT|PRIMARY KEY|| 
+|name|VARCHAR(100)|NOT NULL||UNIQUE|| 
+|address|VARCHAR(100)|NOT NULL|||| 
+|date|DATE|NOT NULL||||  
+  
+**COMPETITORS**
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|competitorId|INT||AUTO_INCREMENT|PRIMARY KEY|| 
+|name|VARCHAR(100)|NOT NULL||UNIQUE|| 
+|age|INT|NOT NULL||||  
+
+**TIMES**
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|timeId|INT||AUTO_INCREMENT|PRIMARY KEY|| 
+|time|FLOAT|NOT NULL||UNIQUE|| 
+|eventName|VARCHAR(100)|NOT NULL|||| 
+|competitorName|VARCHAR(100)|NOT NULL||||  
+
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
