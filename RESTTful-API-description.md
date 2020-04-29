@@ -91,8 +91,11 @@ You can get a maximum of <strong>2 points in this section</strong>
 
 ---
 
-:pencil2: 
-The RaceTime Tracker API is an easy and simple to use web API that manages race/competition data. The data is stored into a database which holds information of event names, competitors and their race times. Essentially the API offers an interface for managing database tables. The APIs goal is to provide a simple management tool for creating applications that for example help sports clubs manage their competition events.  The API can be used to create and app that can create race events, look up the information of certain events, their competitors and their times. The user of the API could also be a website managed by a sports club that displays their latest race results on their frontpage. 
+:pencil2:
+ 
+The RaceTime Tracker API is an easy and simple to use web API that manages race/competition data. The data is stored into a database which holds information of event names, competitors and their race times. Essentially the API offers an interface for managing database tables. The APIs goal is to provide a simple management tool for creating applications that for example help sports clubs manage their competition events.
+
+The API can be used to create and app that can create race events, look up the information of certain events, their competitors and their times. The user of the API could also be a website managed by a sports club that displays their latest race results on their frontpage. 
 
 
 ## Main concepts and relations
@@ -142,7 +145,9 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 
 :pencil2:
-‘Master’ user creates an event for the race where data can be written by the master or the clients (when given permission, for example to register for a race). The race event holds the information about the race itself, its name, location, date, list of competitors and extra info text. Each competitor consists of name, team/club, age, gender, time and possible points. The events are either stored for a limited amount or can be archived elsewhere. Clients can also delete their own data to make the API GDPR compliant. 
+
+The API permits users to track race times of competitors that attend a race. Events have a list of events that have competitors and their times. A competitor takes part in a race and receives a time.  
+
 
 
 ## API uses
@@ -183,13 +188,10 @@ In this section you can get a maximum of <strong>2 points</strong>
 
 
 :pencil2:
-First client
-RaceTracker
-What we described before!
 
-Second client:
-Restaurant ranking tool:
-Client can create new objects, for example restaurants, give existing objects points and other information like opening hours or textual feedback.
+First client is an app that allows the user to add, remove, modify and show different race events. Then add competitors and their times to these races. The app can be created as an CLI client to easily test the implementation. Other use would be to implement it to some webpage to display recent race events.   
+
+Second client is a restaurant ranking tool: User can create new objects, for example restaurants, give existing objects points and other information like opening hours or textual feedback. 
 
 
 
@@ -232,7 +234,9 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 
 
-:pencil2: Place tracking API (https://github.com/Steppschuh/PlaceTracking) allows you to make time and place tracking. You can create users, topics and track their time and locations. With the collected data you can for example analyze how much time have you used in a project or who is currently at the office. This API is pure REST. 
+:pencil2:
+
+Place tracking API (https://github.com/Steppschuh/PlaceTracking) allows you to make time and place tracking. You can create users, topics and track their time and locations. With the collected data you can for example analyze how much time have you used in a project or who is currently at the office. This API is pure REST. 
 
 
 
