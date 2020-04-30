@@ -117,17 +117,17 @@ You can get a maximum of 2.5 points after completing this section.
 
 |  Resource name           | Resource url | Resource description |
 |:-----------------------: |:------------:|:--------------------:|
-|event|/api/event|                      |
-|events|/api/events|                      |
-|competitor|/api/competitor|                      |
-|competitors|/api/competitors|                      |
-|time|/api/time|                      |
-|times|/api/times|                      |
-|event times|/api/times/event|                      |
-|times below|/api/times/below|                      |
-|top times|/api/times/top|                      |
-|competitor times for event|/api/time/competitor/event|                      |
-|competitor times|/api/times/competitor|                      |
+|event|/api/event|single event handling|
+|events|/api/events|handle whole events table|
+|competitor|/api/competitor|single competitor handling|
+|competitors|/api/competitors|handle whole competitors table|
+|time|/api/time|single time handling|
+|times|/api/times|handle whole times table|
+|event times|/api/times/event|handle times for single event|
+|times below|/api/times/below|handle times below value for single event|
+|top times|/api/times/top|handle top times for single event|
+|competitor times for event|/api/time/competitor/event|handle single competitor times for single event|
+|competitor times|/api/times/competitor|handle competitor time|
 
 
 :pencil2: *Draw here your state machine diagram*
