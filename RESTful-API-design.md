@@ -312,6 +312,11 @@ You can get a maximum of 8 points in this section:
 
 
 
+All the resources in the system have only one logical URI, so the requirement of the uniform interface is conformed. 
+
+The API does not store any kind of state information, so the requirement of statelessness is conformed. 
+
+
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
