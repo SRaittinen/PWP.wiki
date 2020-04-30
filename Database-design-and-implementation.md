@@ -107,7 +107,7 @@ You can get a maximum of 3 points after completing this section.
 ---
 
 :pencil2: *The table can have the following structure*  
-**EVENTS**
+**events**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |eventId|INT||AUTO_INCREMENT|PRIMARY KEY|| 
@@ -115,14 +115,14 @@ You can get a maximum of 3 points after completing this section.
 |address|VARCHAR(100)|NOT NULL|||| 
 |date|DATE|NOT NULL||||  
   
-**COMPETITORS**
+**competitors**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |competitorId|INT||AUTO_INCREMENT|PRIMARY KEY|| 
 |name|VARCHAR(100)|NOT NULL||UNIQUE|| 
 |age|INT|NOT NULL||||  
 
-**TIMES**
+**times**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |timeId|INT||AUTO_INCREMENT|PRIMARY KEY|| 
