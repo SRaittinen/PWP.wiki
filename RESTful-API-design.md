@@ -130,7 +130,8 @@ You can get a maximum of 2.5 points after completing this section.
 |competitor times|/api/times/competitor|handle competitor time|
 
 
-:pencil2: *Draw here your state machine diagram*
+:pencil2: *Draw here your state machine diagram*  
+[[/uploads/state_diagram.png|ALT TEXT]]
 
 
 
