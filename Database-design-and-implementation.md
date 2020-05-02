@@ -106,16 +106,33 @@ You can get a maximum of 3 points after completing this section.
 
 ---
 
-:pencil2: *The table can have the following structure*
-
+:pencil2: *The table can have the following structure*  
+**events**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+|eventId|INT||unique event id|PRIMARY KEY|| 
+|name|VARCHAR(100)|NOT NULL|event's name|UNIQUE|| 
+|address|VARCHAR(100)|NOT NULL|event's address||| 
+|date|DATE|NOT NULL|event's date|||  
+  
+**competitors**
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|competitorId|INT||unique competitor id|PRIMARY KEY|| 
+|name|VARCHAR(100)|NOT NULL|competitor's name|UNIQUE|| 
+|age|INT|NOT NULL|competitor's age|||  
 
-:pencil2: *Do not forget to include a diagram presenting the relations*
+**times**
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|timeId|INT||unique time id|PRIMARY KEY|| 
+|time|FLOAT|NOT NULL|competitor's time|UNIQUE|| 
+|eventName|VARCHAR(100)|NOT NULL|||foreign key, references EVENTS.name| 
+|competitorName|VARCHAR(100)|NOT NULL|||foreign key, references COMPETITORS.name|  
+
+
+:pencil2: *Do not forget to include a diagram presenting the relations*  
+[[/uploads/relationpresentation.png|ALT TEXT]]
 
 ## Database implementation
 ---
