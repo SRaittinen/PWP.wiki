@@ -110,23 +110,23 @@ You can get a maximum of 3 points after completing this section.
 **events**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|eventId|INT||AUTO_INCREMENT|PRIMARY KEY|| 
-|name|VARCHAR(100)|NOT NULL||UNIQUE|| 
-|address|VARCHAR(100)|NOT NULL|||| 
-|date|DATE|NOT NULL||||  
+|eventId|INT||unique event id|PRIMARY KEY|| 
+|name|VARCHAR(100)|NOT NULL|event's name|UNIQUE|| 
+|address|VARCHAR(100)|NOT NULL|event's address||| 
+|date|DATE|NOT NULL|event's date|||  
   
 **competitors**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|competitorId|INT||AUTO_INCREMENT|PRIMARY KEY|| 
-|name|VARCHAR(100)|NOT NULL||UNIQUE|| 
-|age|INT|NOT NULL||||  
+|competitorId|INT||unique competitor id|PRIMARY KEY|| 
+|name|VARCHAR(100)|NOT NULL|competitor's name|UNIQUE|| 
+|age|INT|NOT NULL|competitor's age|||  
 
 **times**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|timeId|INT||AUTO_INCREMENT|PRIMARY KEY|| 
-|time|FLOAT|NOT NULL||UNIQUE|| 
+|timeId|INT||unique time id|PRIMARY KEY|| 
+|time|FLOAT|NOT NULL|competitor's time|UNIQUE|| 
 |eventName|VARCHAR(100)|NOT NULL|||foreign key, references EVENTS.name| 
 |competitorName|VARCHAR(100)|NOT NULL|||foreign key, references COMPETITORS.name|  
 
