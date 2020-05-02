@@ -131,7 +131,8 @@ You can get a maximum of 3 points after completing this section.
 |competitorName|VARCHAR(100)|NOT NULL|||foreign key, references COMPETITORS.name|  
 
 
-:pencil2: *Do not forget to include a diagram presenting the relations*
+:pencil2: *Do not forget to include a diagram presenting the relations*  
+[[/uploads/relationpresentation.png|ALT TEXT]]
 
 ## Database implementation
 ---
