@@ -132,7 +132,7 @@ You can get a maximum of 3 points after completing this section.
 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*  
-[[/uploads/relationpresentation.png|ALT TEXT]]
+[[https://github.com/SRaittinen/PWP.wiki.git/raw/master/uploads/relationpresentation.png]]
 
 ## Database implementation
 ---
