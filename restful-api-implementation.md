@@ -74,7 +74,21 @@ A list of all implemented resources. Consider that not all resources that you ha
 
 
 
-:pencil2: *Write here your text*
+:pencil2: *Write here your text*  
+|                           | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
+|:------------------------: |:------:|:-----:|:-------:|:------:|:--------:|
+|event|X|X||X|X| 
+|events|X||||X|  
+|competitor|X|X||X|X|  
+|competitors|X||||X| 
+|time||X||X|X|  
+|times|X||||X|  
+|event times|X|||||  
+|times below|X|||||  
+|top times|X|||||  
+|competitor times for event|X|||||  
+|competitor times|X|||||  
+
 
 
 
