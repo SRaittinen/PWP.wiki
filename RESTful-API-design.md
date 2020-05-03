@@ -131,7 +131,7 @@ You can get a maximum of 2.5 points after completing this section.
 
 
 :pencil2: *Draw here your state machine diagram*  
-[[/uploads/state_diagram.png|ALT TEXT]]
+[[/uploads/state_diagram_corrected.png|ALT TEXT]]
 
 
 
