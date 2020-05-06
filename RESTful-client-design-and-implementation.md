@@ -190,8 +190,8 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 ---
 
-:pencil2: *Add your diagrams here*
-
+:pencil2: *Add your diagrams here*  
+[[/uploads/client_diagram.png|ALT TEXT]]
 ## Client implementation
 
 ---
