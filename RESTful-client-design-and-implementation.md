@@ -116,28 +116,28 @@ You can get a maximum of 2.0 points in this section:
 
 :pencil2: *Write here your text*  
 Our clients possible commands are:  
-    getEvent:                   Get single event info
-    newEvent:                   Create a new event
-    updateEvent:                Update event info
-    deleteEvent:                Delete single event
-    getEvents:                  Get all events
-    deleteEvents:               Delete all events
-    getCompetitor:              Get single competitor info
-    newCompetitor:              Add new competitor
-    updateCompetitor:           Update single competitor
-    deleteCompetitor:           Delete single competitor
-    getCompetitors:             Get all competitors
-    deleteCompetitors:          Delete all competitors
-    newTime:                    Add time
-    updateTime:                 Update single time
-    deleteTime:                 Delete single time
-    getTimes:                   Get all times
-    getEventTimes:              Get all times for one event
-    deleteTimes:                Delete all times
-    getTimesBelow:              Get times below certain value given
-    getTopTimes:                Get top times for one event
-    getCompetitorEventTimes:    Get times for certain competitor on certain event
-    getCompetitorTimes:         Get all times for competitor on all events
+    getEvent:                   Get single event info  
+    newEvent:                   Create a new event  
+    updateEvent:                Update event info  
+    deleteEvent:                Delete single event  
+    getEvents:                  Get all events  
+    deleteEvents:               Delete all events  
+    getCompetitor:              Get single competitor info  
+    newCompetitor:              Add new competitor  
+    updateCompetitor:           Update single competitor  
+    deleteCompetitor:           Delete single competitor  
+    getCompetitors:             Get all competitors  
+    deleteCompetitors:          Delete all competitors  
+    newTime:                    Add time  
+    updateTime:                 Update single time  
+    deleteTime:                 Delete single time  
+    getTimes:                   Get all times  
+    getEventTimes:              Get all times for one event  
+    deleteTimes:                Delete all times  
+    getTimesBelow:              Get times below certain value given  
+    getTopTimes:                Get top times for one event  
+    getCompetitorEventTimes:    Get times for certain competitor on certain event  
+    getCompetitorTimes:         Get all times for competitor on all events  
     help:                       Print the usage guide  
   
 Every command does what it says. 
