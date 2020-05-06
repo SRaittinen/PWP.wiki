@@ -153,7 +153,8 @@ You can get a maximum of 1.5 points in this section:
 
 ---
 
-:pencil2: *Add your diagrams here*
+:pencil2:  
+Our client is CLI client, not GUI.
 
 ### Screen workflow
 
