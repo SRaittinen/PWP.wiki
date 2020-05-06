@@ -309,7 +309,7 @@ You can get a maximum of 8 points in this section:
 
 
 
-:pencil2: *Write here your text*
+:pencil2:  
 
 **Addressability**  
 Every resource is presented by URIs so that every action can be given an address. This results that the same address always results in the same resource being accessed.  
