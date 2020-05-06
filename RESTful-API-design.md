@@ -311,10 +311,16 @@ You can get a maximum of 8 points in this section:
 
 :pencil2: *Write here your text*
 
-
-
-All the resources in the system have only one logical URI, so the requirement of the uniform interface is conformed. 
-
+**Addressability**  
+Every resource is presented by URIs so that every action can be given an address. This results that the same address always results in the same resource being accessed.  
+  
+**Uniform interface**  
+API’s all the resources in the system have unique URI and they are accessible by using this URI, so the requirement of the uniform interface is conformed.  
+  
+**Connectedness**  
+Due to the lack of hypermedia there are no paths be followed using the hypermedia links. Although the resources are connected to each other.  
+  
+**Statelessness**  
 The API does not store any kind of state information, so the requirement of statelessness is conformed. 
 
 
