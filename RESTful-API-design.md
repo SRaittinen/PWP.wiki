@@ -259,7 +259,7 @@ You can get a maximum of 13.5 points in this section:
 
 
 
-:pencil2: <strong>Include here the link to the hypermedia API documentation </strong>
+:pencil2: <strong>https://racetimetracker.docs.apiary.io/#reference</strong>
 
 
 
