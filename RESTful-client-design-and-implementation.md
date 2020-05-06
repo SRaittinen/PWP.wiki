@@ -115,7 +115,7 @@ You can get a maximum of 2.0 points in this section:
 
 
 :pencil2: *Write here your text*  
-Our clients possible commands are:  
+Our client's possible commands are:  
 
     getEvent:                   Get single event info  
     newEvent:                   Create a new event  
