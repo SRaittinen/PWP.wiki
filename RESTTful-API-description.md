@@ -243,8 +243,7 @@ Place tracking API (https://github.com/Steppschuh/PlaceTracking) allows you to m
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|Main concepts and relations|ALL|2| 
+|API Uses|Santeri Raittinen|2| 
+|API Uses|Topi Kurtelius|1|
+|Related Work|Topi Kurtelius|1| 
