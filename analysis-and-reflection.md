@@ -232,8 +232,6 @@ This section should not contain anything. Just be sure that meeting notes and re
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|Wiki|Santeri Raittinen|2| 
+|Wiki|Topi Kurtelius|1| 
+|Wiki|Väinö Juntura|1|  
