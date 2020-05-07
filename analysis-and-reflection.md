@@ -78,7 +78,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 :pencil2:
 
-RESTful API:
+API:
 
 Foremost, we would have improved the API by implementing the hypermedia content. We made a conscious choice in not inclduing it, even though it affects the RESTfulness of the API. As the one key REST principles is connectedness, it also would have made using the API more modern. A major problem with the current API implementation is its lack of universatility, as its uses are very specific and hence, limited. One option would be adding more basic functions, e.g. subscription system that would enable the user of the API to subscribe to certain resources and get notified on changes or time intervals. Another practical issue with the API is its error handing and reply message formatting, as for example all reply messages could be stored into a one json file and the correct message could be fetched from this folder if needed. This would also improve the universality and widen the possibilities for further developments of the API.
 
