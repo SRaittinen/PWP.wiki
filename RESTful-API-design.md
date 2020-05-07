@@ -327,7 +327,8 @@ The API does not store any kind of state information, so the requirement of stat
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|RESTful API Design|Väinö Juntura|3| 
+|RESTful API Design|Topi Kurtelius|2| 
+|RESTful API Design|Santeri Raittinen|5| 
+|Apiary|Topi Kurtelius|6| 
+|Apiary|Santeri Raittinen|4| 
