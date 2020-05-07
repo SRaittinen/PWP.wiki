@@ -265,8 +265,12 @@ In this section you can get a maximum of 3.5 points.
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|Database Design|Topi Kurtelius|3|  
+|Database Design|Väinö Juntura|2|  
+|Database Design|Santeri Raittinen|2
+|Database Implementation|Väinö Juntura|5| 
+|Database Implementation|Topi Kurtelius|3| 
+|Database Implementation|Santeri Raittinen|3|  
+|Database Testing|Väinö Juntura|6|  
+|Database Testing|Santeri Raittinen|4|  
+|Database Testing|Topi Kurtelius|1|  
