@@ -76,8 +76,15 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: *Write here your text*
+:pencil2:
 
+RESTful API:
+
+Foremost, we would have improved the API by implementing the hypermedia content. We made a conscious choice in not inclduing it, even though it affects the RESTfulness of the API. As the one key REST principles is connectedness, it also would have made using the API more modern. A major problem with the current API implementation is its lack of universatility, as its uses are very specific and hence, limited. One option would be adding more basic functions, e.g. subscription system that would enable the user of the API to subscribe to certain resources and get notified on changes or time intervals. Another practical issue with the API is its error handing and reply message formatting, as for example all reply messages could be stored into a one json file and the correct message could be fetched from this folder if needed. This would also improve the universality and widen the possibilities for further developments of the API.
+
+CLIENT:
+
+As our client is a simple CLI implementation that needs to be run everytime for each different command, using it is not very smooth. The main purpose of the client was to highlight the capabilities of the API with a simple implementation with not much user experience in mind. The next logical step would be to improve the screen flow by making it a continous application with different menu options. Adding graphical interface would have taken it to a new level, but due to the scope of the course it was not necessary. 
 
 
 ## Lessons learnt
@@ -115,8 +122,9 @@ Discuss in this section the things that you would have done differently if you s
 
 
 
-:pencil2: *Write here your text*
+:pencil2:
 
+If we were to redo this project, we would start with more diligent time management. More regular working on the project throughout the course, by e.g. having weekly meetings, would have helped us to avoid unnecessary stress that build up as the deadline drew near. One way to distripute the work more evenly would have been to choose the option with intermediate deadlines. If we had chosen to go with this option from the beginning, we would have probably also leaned towards using Python programming language, which would have been more efficient as it would have matched with the instructions and assignments. In addition, only one member in our group was moderately proficient with nodejs so using Pyhton would have made more sense.
 
 
 ## Comments about the project
@@ -154,8 +162,9 @@ Comment where you encountered the main difficulties while doing your project wor
 
 
 
-:pencil2: *Write here your text*
+:pencil2:
 
+As implied in the previous paragraph, the main difficulty for our group was finding motivation and investing time in the project. Due to all of the group members having overlapping courses and deadlines, this one ended up being neglected among the overall workload. Understanding the theoretical part and the concepts of RESTful API also caused some headaches. The coding and the practical implementation on the other hand was a fairly smooth process.
 
 
 ## Comments about the course
@@ -192,7 +201,11 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+:pencil2:
+
+While we appreciated the option to use other programming language instead of the recommended Python, the valuation criteria were very “Python biased”. Because of the differences between the two programming languages, we had some difficulty figuring out what was expected.
+Unfortunately due to overlapping schedules (both work and other courses) with the guided lab session times, of which attendance was mandatory, taking the option with intermediate deadlines was not a possibility for our group, even if it would have been beneficial for us otherwise. The overall structure of the course is very clear, well-organized and comprehensive. The use of lovelace for the programming exercises is always a pleasure.
+
 
 # Project management
 ---
