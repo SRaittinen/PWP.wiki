@@ -214,8 +214,6 @@ In this section you can get a maximum of <strong>14</strong> points:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|API Implementation|Väinö Juntura|25|  
+|API Implementation|Santeri Raittinen|15|  
+|API Implementation|Topi Kurtelius|10|   
