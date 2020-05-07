@@ -114,7 +114,7 @@ You can get a maximum of 2.0 points in this section:
 
 
 
-:pencil2: *Write here your text*  
+:pencil2:
 Our client is a CLI client. Client works by executing different commands relating to events, times and competitors.  
 Our client's possible commands are:  
 
