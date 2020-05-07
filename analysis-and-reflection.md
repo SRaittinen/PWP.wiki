@@ -124,7 +124,7 @@ Discuss in this section the things that you would have done differently if you s
 
 :pencil2:
 
-If we were to redo this project, we would start with more diligent time management. More regular working on the project throughout the course, by e.g. having weekly meetings, would have helped us to avoid unnecessary stress that build up as the deadline drew near. One way to distripute the work more evenly would have been to choose the option with intermediate deadlines. If we had chosen to go with this option from the beginning, we would have probably also leaned towards using Python programming language, which would have been more efficient as it would have matched with the instructions and assignments. In addition, only one member in our group was moderately proficient with nodejs so using Pyhton would have made more sense.
+If we were to redo this project, we would start with more diligent time management. More regular working on the project throughout the course, by e.g. having weekly meetings, would have helped us to avoid unnecessary stress that build up as the deadline drew near. One way to distripute the work more evenly would have been to choose the option with intermediate deadlines. If we had chosen to go with this option from the beginning, we would have probably also leaned towards using Python programming language, which would have been more efficient as it would have matched with the instructions and assignments. In addition, only one member in our group was moderately proficient with nodejs so using Python would have made more sense.
 
 
 ## Comments about the project
